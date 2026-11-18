@@ -1,5 +1,5 @@
-import { Motor } from "./motor.ts";  // ➕ .ts
-import { Rad } from "./rad.ts";       // ➕ .ts
+import { Motor } from "../Motor/motor.ts";
+import { Rad } from "../Rad/rad.ts";      
 
 export class Auto {
     private _marke: string = "";
@@ -29,6 +29,14 @@ export class Auto {
 
     get ps(): number { return this._ps; }
     set ps(value: number) { this._ps = value; }
+
+    reifenAustauschen(neueRaeder: Rad[]): void {
+        if (neueRaeder.length !== 4) {
+            throw new RangeError("Ein Auto muss genau vier Räder haben.");
+        }
+
+        this._raeder = [...neueRaeder];
+    }
 
     fahren() {
         console.log("Auto data Marke: " + this._marke + ", Ps: " + this._ps + ", Farbe: " + this._farbe + " fährt.");
