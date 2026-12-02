@@ -1,51 +1,80 @@
+// Klassen importieren
 import { Auto } from "./Auto/auto.ts";
 import { Rad } from "./Rad/rad.ts";
 
+// Mögliche Farben, Automarken und Reifenmarken
 const farben = ["rot", "blau", "grün", "gelb"];
 const automarken = ["BMW", "Mercedes", "Audi", "VW", "Opel"];
-const reifenMarken = ["Pirelli", "Michelin", "Continental", "Bridgestone"]; // Neue Reifenmarken
+const reifenMarken = ["Pirelli", "Michelin", "Continental", "Bridgestone"];
 
-// --- Einzelnes Auto erstellen + Reifen austauschen ---
-const auto = new Auto(
-    automarken[Math.floor(Math.random() * automarken.length)],
-    890,
-    farben[Math.floor(Math.random() * farben.length)]
-);
-auto.reifenAustauschen([
-    new Rad("Michelin", 18),
-    new Rad("Michelin", 18),
-    new Rad("Michelin", 18),
-    new Rad("Michelin", 18)
-]);
-console.log("--- Einzelnes Auto (mit Reifen) ---");
+// Zufälligen Wert aus einem Array auswählen
+function zufallsWert(liste: string[]): string {
+    let index = Math.floor(Math.random() * liste.length);
+    return liste[index];
+}
+
+// Zufällige Automarke und Farbe auswählen
+let marke = zufallsWert(automarken);
+let farbe = zufallsWert(farben);
+
+// Einzelnes Auto erstellen
+let auto = new Auto(marke, 890, farbe);
+
+// Leeres Reifen-Array erstellen
+let reifen: Rad[] = [];
+
+// Vier Michelin-Reifen erstellen
+for (let i = 0; i < 4; i++) {
+    let rad = new Rad("Michelin", 18);
+    reifen.push(rad);
+}
+
+// Reifen des Autos austauschen
+auto.reifenAustauschen(reifen);
+
+// Autodaten ausgeben
+console.log("--- Einzelnes Auto ---");
 auto.printdata();
 
-// --- 1000 Autos erstellen ---
-const anzahlAutos = 1000;
-const autos: Auto[] = [];
-for (let i = 0; i < anzahlAutos; i++) {
-    autos.push(new Auto(
-        automarken[Math.floor(Math.random() * automarken.length)],
-        Math.floor(Math.random() * 350) + 1,
-        farben[Math.floor(Math.random() * farben.length)]
-    ));
+// Leeres Auto-Array erstellen
+let autos: Auto[] = [];
+
+// 1000 Autos erstellen
+for (let i = 0; i < 1000; i++) {
+
+    // Zufällige Eigenschaften bestimmen
+    let marke = zufallsWert(automarken);
+    let farbe = zufallsWert(farben);
+    let leistung = Math.floor(Math.random() * 350) + 1;
+
+    // Neues Auto erstellen
+    let neuesAuto = new Auto(marke, leistung, farbe);
+
+    // Auto zum Array hinzufügen
+    autos.push(neuesAuto);
 }
 
-// 🔥 NEU: Reifenaustausch für ALLE 1000 Autos
-for (const auto of autos) {
-    // Zufällige Reifenmarke und Größe (16-18 Zoll)
-    const reifenMarke = reifenMarken[Math.floor(Math.random() * reifenMarken.length)];
-    const reifenGroesse = Math.floor(Math.random() * 3) + 16; // 16, 17 oder 18
+// Alle Autos durchgehen
+for (let auto of autos) {
 
-    auto.reifenAustauschen([
-        new Rad(reifenMarke, reifenGroesse),
-        new Rad(reifenMarke, reifenGroesse),
-        new Rad(reifenMarke, reifenGroesse),
-        new Rad(reifenMarke, reifenGroesse)
-    ]);
+    // Zufällige Reifenmarke und Größe bestimmen
+    let reifenMarke = zufallsWert(reifenMarken);
+    let groesse = Math.floor(Math.random() * 3) + 16;
+
+    // Leeres Reifen-Array erstellen
+    let neueReifen: Rad[] = [];
+
+    // Vier neue Reifen erstellen
+    for (let i = 0; i < 4; i++) {
+        let rad = new Rad(reifenMarke, groesse);
+        neueReifen.push(rad);
+    }
+
+    // Reifen des jeweiligen Autos austauschen
+    auto.reifenAustauschen(neueReifen);
 }
 
-// --- Suchfunktionen (mit filter) ---
+// Suchfunktionen
 function sucheAutosNachMarke(autos: Auto[], gesuchteMarke: string): Auto[] {
     return autos.filter(auto => auto.marke.toLowerCase() === gesuchteMarke.toLowerCase());
 }
@@ -54,20 +83,16 @@ function sucheAutosNachFarbe(autos: Auto[], gesuchteFarbe: string): Auto[] {
     return autos.filter(auto => auto.farbe.toLowerCase() === gesuchteFarbe.toLowerCase());
 }
 
-// --- Übersichtliche Ausgabe ---
-console.log("\n--- Alle Autos (erster 10 von 1000, mit neuen Reifen) ---");
-for (let i = 0; i < Math.min(10, autos.length); i++) {
-    autos[i].printdata();
+//Die Funktion gibt eine Überschrift, die Anzahl der Autos und anschließend die Daten jedes Autos aus.
+function autosAusgeben(ueberschrift: string, autos: Auto[]): void {
+    console.log("\n" + ueberschrift);
+    console.log("Anzahl Autos: " + autos.length);
+
+    for (const auto of autos) {
+        auto.printdata();
+    }
 }
 
-const gefundeneBMWs = sucheAutosNachMarke(autos, "BMW");
-console.log(`\n--- Gefundene BMWs (${gefundeneBMWs.length} Stück) ---`);
-for (let i = 0; i < Math.min(5, gefundeneBMWs.length); i++) {
-    gefundeneBMWs[i].printdata();
-}
-
-const gefundeneRoteAutos = sucheAutosNachFarbe(autos, "rot");
-console.log(`\n--- Gefundene rote Autos (${gefundeneRoteAutos.length} Stück) ---`);
-for (let i = 0; i < Math.min(5, gefundeneRoteAutos.length); i++) {
-    gefundeneRoteAutos[i].printdata();
-}
+autosAusgeben("Alle Autos", autos);
+autosAusgeben("Gefundene BMWs", sucheAutosNachMarke(autos, "BMW"));
+autosAusgeben("Gefundene rote Autos", sucheAutosNachFarbe(autos, "rot"));

@@ -7,19 +7,9 @@ export class Rad {
         this._groesse = groesse;
     }
 
-    get marke(): string {
-        return this._marke;
-    }
+    get marke(): string { return this._marke; }
+    set marke(value: string) { this._marke = value; }
 
-    set marke(value: string) {
-        this._marke = value;
-    }
-
-    get groesse(): number {
-        return this._groesse;
-    }
-
-    set groesse(value: number) {
-        this._groesse = value;
-    }
+    get groesse(): number { return this._groesse; }
+    set groesse(value: number) { this._groesse = value; }
 }

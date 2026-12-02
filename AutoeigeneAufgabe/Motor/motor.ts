@@ -7,19 +7,9 @@ export class Motor {
         this._kraftstoff = kraftstoff;
     }
 
-    get ps(): number {
-        return this._ps;
-    }
+    get ps(): number { return this._ps; }
+    set ps(value: number) { this._ps = value; }
 
-    set ps(value: number) {
-        this._ps = value;
-    }
-
-    get kraftstoff(): string {
-        return this._kraftstoff;
-    }
-
-    set kraftstoff(value: string) {
-        this._kraftstoff = value;
-    }
+    get kraftstoff(): string { return this._kraftstoff; }
+    set kraftstoff(value: string) { this._kraftstoff = value; }
 }
