@@ -1,0 +1,49 @@
+/* Box mittig platzieren und umranden. */
+main {
+  max-width: 380px;
+  margin: 40px auto;
+  padding: 16px;
+  background: #eee;
+  border: 1px solid black;
+  font-family: sans-serif;
+}
+
+/* Zahl rechts anzeigen. */
+output {
+  display: block;
+  padding: 10px;
+  background: #d3ddc2;
+  text-align: right;
+  font-size: 30px;
+}
+
+/* Ziffern links, Rechenzeichen rechts. */
+.keys {
+  display: grid;
+  grid-template-columns: 3fr 1fr;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+/* Abstand zwischen den Tasten. */
+.ziffern,
+.rechenoperationen {
+  display: grid;
+  column-gap: 6px;
+}
+
+/* Drei Spalten für Ziffern. */
+.ziffern {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* Null über drei Spalten ziehen. */
+.ziffern button:last-child {
+  grid-column: span 3;
+}
+
+/* Höhe und Schriftgröße der Tasten. */
+button {
+  min-height: 44px;
+  font-size: 24px;
+}

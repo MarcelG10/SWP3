@@ -1,0 +1,272 @@
+:root {
+    color-scheme: dark;
+    font-family: system-ui, sans-serif;
+    background: #101115;
+    color: #f5f2e7;
+    --akzent: #e7fa53;
+    --signal: #ff9368;
+    --linie: #3a3b46;
+    --gedaempft: #b7b7c5;
+    --flaeche: #191b23;
+    --tief: #121319;
+    --mono: "Cascadia Mono", "Consolas", monospace;
+    --titel: "Bahnschrift", "Arial Black", system-ui, sans-serif;
+    line-height: 1.5;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid var(--akzent); outline-offset: 3px; }
+h1, h2, p { margin-top: 0; }
+h2 { font: 800 clamp(1.45rem, 3vw, 2.45rem)/1.1 var(--titel); letter-spacing: -.035em; margin-bottom: 1rem; }
+a { color: var(--akzent); }
+.masthead {
+    border-top: 4px solid var(--akzent);
+    border-bottom: 1px solid var(--linie);
+    background-color: #161720;
+    background-image: radial-gradient(ellipse at 49% 5%, #37333e, transparent 70%),
+        repeating-linear-gradient(130deg, #bbb8d009 0 1px, transparent 1px 5px);
+}
+.masthead-inner, .werkstatt { width: min(94%, 1490px); margin-inline: auto; }
+.masthead-inner { padding-block: 0 clamp(1rem, 2.5vw, 2.15rem); }
+.titelblock {
+    display: flex; justify-content: space-between; align-items: end;
+    gap: .75rem 1.25rem; padding-block: clamp(.85rem, 2.1vw, 1.65rem);
+}
+.sparte { margin: 0 0 .25rem; color: var(--gedaempft); font: 700 .88rem/1.3 var(--mono); letter-spacing: .12em; text-transform: uppercase; }
+h1 { margin: 0; font: italic 900 clamp(2.6rem, 5.2vw, 5.25rem)/.87 var(--titel); letter-spacing: -.075em; }
+h1 span { color: var(--akzent); }
+.schnellzugriff { display: flex; gap: .45rem; flex-wrap: wrap; }
+.schnellzugriff a {
+    padding: .5rem .65rem; border: 1px solid var(--linie); color: inherit;
+    font: 700 .875rem var(--mono); text-decoration: none; background: var(--tief);
+}
+.schnellzugriff a:hover { border-color: var(--akzent); color: var(--akzent); }
+.leitstand {
+    display: grid;
+    grid-template-columns: minmax(0, 2.05fr) minmax(11rem, .95fr) minmax(11rem, .77fr);
+    gap: clamp(.65rem, 1.45vw, 1.4rem);
+    align-items: stretch;
+}
+.streckenkarte {
+    position: relative; isolation: isolate; min-width: 0;
+    border: 1px solid #444756; border-top: 3px solid #9fa4ff;
+    background:
+        radial-gradient(ellipse at 42% 42%, #3034536b, transparent 70%),
+        linear-gradient(90deg, #777eb420 1px, transparent 1px),
+        linear-gradient(0deg, #777eb420 1px, transparent 1px), #151620;
+    background-size: auto, 1.45rem 1.45rem, 1.45rem 1.45rem, auto;
+}
+.strecken-kopf { position: relative; padding: .85rem 1rem 0; }
+.strecken-kopf h2 { font-size: clamp(1.3rem, 2.25vw, 1.85rem); margin: 0 0 .15rem; }
+.strecken-kopf p, .streckenstatus { font-size: .85rem; color: var(--gedaempft); margin: 0; }
+.streckenansicht { position: relative; aspect-ratio: 7 / 3; }
+#rennstrecke, #streckenmarken { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
+.streckenpunkt {
+    position: absolute; z-index: 1; left: var(--x); top: var(--y); translate: -50% -50%;
+    display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: .4rem;
+    width: clamp(4.7rem, 19%, 8.15rem); min-height: 2rem; padding: .33rem .45rem;
+    border: 1px solid var(--punktfarbe); background: #171924;
+    color: #f5f2e7; font: 700 .85rem var(--mono); text-align: left;
+    box-shadow: .2rem .23rem 0 #07080d;
+}
+.streckenpunkt:hover, .streckenpunkt[aria-pressed="true"] { border-color: var(--punktfarbe); background: var(--punktfarbe); color: #101115; }
+.streckenpunkt:focus-visible { z-index: 2; }
+.streckenmarke { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.streckenanzahl { color: var(--punktfarbe); }
+.streckenpunkt:hover .streckenanzahl, .streckenpunkt[aria-pressed="true"] .streckenanzahl { color: #101115; }
+.streckenstatus { min-height: 1.35rem; padding: 0 1rem .7rem; }
+.streckenstatus:not(:empty) { color: var(--akzent); }
+.bestand-kopf { display: flex; justify-content: space-between; align-items: start; gap: .6rem; flex-wrap: wrap; }
+button.filter-chip { border-color: #9fa4ff; color: #d3d5ff; background: #23243b; min-height: 2rem; padding: .25rem .5rem; }
+
+.instrument {
+    display: grid; place-items: center;
+    background: radial-gradient(circle at center, #282a36 0 32%, #15161e 68%);
+    border: 1px solid var(--linie);
+    padding: .8rem 1rem;
+}
+.drehzahlmesser {
+    position: relative; isolation: isolate; aspect-ratio: 1;
+    width: min(100%, 19rem);
+    border-radius: 50%;
+    background: radial-gradient(circle, #2a2933 0%, #161721 65%, #121318 100%);
+    border: 2px solid #444651;
+    box-shadow: inset 0 0 0 4px #181920, inset 0 0 2.4rem #08090d, 0 .6rem 1.4rem #07080c70;
+}
+.skala, .bogen { position: absolute; inset: .6rem; border-radius: 50%; }
+.skala {
+    background: conic-gradient(from 230deg, var(--akzent) 0 var(--bogen-winkel, 0deg),
+        #55594b var(--bogen-winkel, 0deg) 211deg, #a66051 211deg 260deg, transparent 260deg);
+    mask: radial-gradient(transparent 66.5%, #000 67%);
+}
+.bogen::before {
+    content: ""; position: absolute; inset: 5%; border-radius: 50%;
+    background: repeating-conic-gradient(from 230deg, #c0bfc9 0 1deg, transparent 1deg 13deg);
+    mask: radial-gradient(transparent 62%, #000 63% 69%, transparent 70%);
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 82% 100%, 50% 50%, 18% 100%, 0 100%);
+}
+#nadel {
+    --winkel: 0deg;
+    width: 44%; height: 3px; position: absolute; left: 50%; top: 50%;
+    transform-origin: 0 50%; transform: rotate(calc(140deg + var(--winkel)));
+    background: linear-gradient(90deg, transparent 20%, var(--signal) 20%);
+    box-shadow: .1rem 0 .6rem #ff93685c;
+    transition: transform .42s ease-out;
+}
+.bogen::after {
+    content: ""; position: absolute; left: 50%; top: 50%; translate: -50% -50%;
+    width: .56rem; height: .56rem; border: 2px solid var(--signal); border-radius: 50%; background: #171822;
+}
+.skala-start, .skala-ende { position: absolute; top: 75%; color: var(--gedaempft); font: 700 .8rem var(--mono); }
+.skala-start { left: 13%; }
+.skala-ende { right: 9%; }
+.messwert { position: absolute; top: 55%; left: 50%; translate: -50%; text-align: center; white-space: nowrap; }
+.messwert strong { display: block; color: var(--akzent); font: 800 clamp(1.6rem, 3.7vw, 3.35rem)/1.12 var(--mono); font-variant-numeric: tabular-nums; }
+.messwert span { color: var(--gedaempft); font-size: .82rem; }
+.werkstattbelegung {
+    display: flex; flex-direction: column; justify-content: center; min-width: 0;
+    border: 1px solid var(--linie); padding: clamp(.9rem, 1.7vw, 1.5rem);
+    background: linear-gradient(150deg, #252733, var(--flaeche) 70%);
+}
+.werkstattbelegung h2 { font: 700 .9rem var(--mono); margin-bottom: .65rem; color: var(--gedaempft); }
+.anzahl { display: grid; gap: .25rem; align-items: baseline; color: var(--gedaempft); font: .9rem var(--mono); }
+.anzahl strong { color: #f5f2e7; font: 800 clamp(1.9rem, 4vw, 3.1rem)/1 var(--mono); letter-spacing: -.065em; }
+.boxenplan { display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: .24rem; margin-top: 1.15rem; }
+.box { aspect-ratio: 1.35; border: 1px solid #929758; background: linear-gradient(90deg, var(--akzent) var(--belegt), #383c34 var(--belegt)); }
+.legende { display: flex; flex-wrap: wrap; gap: .5rem 1rem; margin-top: .75rem; color: var(--gedaempft); font-size: .82rem; }
+.legende span::before { content: ""; display: inline-block; width: .61rem; height: .61rem; margin-right: .38rem; border: 1px solid #929758; background: var(--akzent); }
+.legende span + span::before { background: #383c34; }
+.werkstatt { display: grid; grid-template-columns: minmax(17rem, .92fr) minmax(0, 2.12fr); align-items: start; gap: clamp(.9rem, 2vw, 1.8rem); padding-block: clamp(1rem, 2.4vw, 2rem) 4rem; }
+.erfassung, .bestand {
+    min-width: 0;
+    border: 1px solid var(--linie);
+    background: var(--flaeche);
+    padding: clamp(.9rem, 2vw, 1.6rem);
+}
+.erfassung { border-top: 4px solid var(--signal); }
+.bestand { border-top: 4px solid var(--akzent); }
+.erfassung h2 { font-size: clamp(1.45rem, 3vw, 2rem); }
+fieldset { padding: 0; margin: 0; border: 0; min-width: 0; }
+#formular-felder > * + * { margin-top: .85rem; }
+label, legend { display: block; font-size: .9rem; font-weight: 650; }
+.einheit { color: var(--gedaempft); font-weight: 450; margin-left: .2rem; }
+input {
+    display: block; width: 100%; min-width: 0; margin-top: .28rem;
+    background: var(--tief); color: inherit; border: 1px solid #676874;
+    border-radius: 0; padding: .62rem .68rem; font: 400 1rem system-ui, sans-serif;
+}
+input::placeholder { color: #9c9eac; }
+.paar { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .55rem .7rem; }
+.reifen { border-top: 1px dashed #737482; }
+.reifen legend { padding-right: .55rem; margin-bottom: .35rem; color: var(--gedaempft); }
+button {
+    background: #242632; color: inherit; border: 1px solid #676874; padding: .5rem .65rem;
+    font: 650 .875rem system-ui, sans-serif; min-height: 2.4rem; cursor: pointer;
+}
+button:hover { border-color: var(--akzent); }
+button:disabled, input:disabled { opacity: .58; cursor: default; }
+button.primaer { background: var(--akzent); border-color: var(--akzent); color: #131509; padding: .65rem 1rem; font-weight: 850; }
+button.primaer:hover { background: #f2ffa0; }
+button.loeschen { color: #ffb6a9; }
+.formular-aktionen, .aktionen { display: flex; flex-wrap: wrap; gap: .45rem; }
+.bestand-kopf h2 { margin: 0 0 .85rem; }
+.leistungsfilter {
+    padding: .75rem;
+    margin-bottom: 1rem;
+    background: var(--tief);
+    border: 1px solid var(--linie);
+}
+.leistungsfilter p { margin-bottom: .55rem; color: var(--gedaempft); font: 700 .87rem var(--mono); }
+.leistungsbalken { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .35rem; }
+.leistungsbalken button {
+    display: grid; gap: .15rem; align-content: end; justify-items: center;
+    background: transparent; padding: .22rem .2rem .34rem;
+    border: 1px solid transparent; font: 700 .82rem var(--mono); min-width: 0;
+}
+.leistungsbalken button:hover { border-color: #828756; }
+.leistungsbalken button[aria-pressed="true"] { border-color: var(--akzent); background: #e7fa5318; color: var(--akzent); }
+.leistungsbalken .menge { font-size: .95rem; }
+.leistungsbalken .klasse { color: var(--gedaempft); }
+.balkenfeld {
+    display: flex; align-items: end; justify-content: center;
+    width: 100%; height: 2.25rem; border-bottom: 1px solid #777986;
+    background: repeating-linear-gradient(0deg, #66687930 0 1px, transparent 1px .72rem);
+}
+.balken { width: 62%; height: var(--hoehe); background: repeating-linear-gradient(0deg, var(--akzent) 0 4px, #a4af42 4px 5px); }
+.leistungsbalken button[aria-pressed="true"] .balken { background: var(--signal); }
+.suche { max-width: 36rem; margin-bottom: .7rem; }
+.zusatzdaten { padding-block: .35rem; }
+.zusatzdaten summary { cursor: pointer; color: var(--gedaempft); font-size: .9rem; }
+.zusatzdaten .paar, .filterfelder { margin-top: .55rem; }
+.zusatzfilter { margin-bottom: .8rem; }
+.filterfelder { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr)); gap: .65rem; }
+#fahrzeuge { list-style: none; display: grid; gap: .48rem; padding: 0; margin: 0; }
+.fahrzeug {
+    display: grid; grid-template-columns: minmax(5rem, .95fr) minmax(8rem, 1.4fr) auto;
+    align-items: center; gap: .75rem; padding: .7rem;
+    background: linear-gradient(100deg, #282a36, #20212b 55%);
+    border: 1px solid #464755; border-left: .32rem solid var(--fahrzeugfarbe, var(--akzent));
+    content-visibility: auto; contain-intrinsic-block-size: auto 4.5rem;
+}
+.schild, dd { overflow-wrap: anywhere; }
+.marke { display: block; font: 850 1.24rem/1.1 var(--titel); letter-spacing: -.01em; }
+.farbe, dt { color: var(--gedaempft); font-size: .875rem; }
+.farbe::before { content: ""; display: inline-block; width: .55rem; height: .55rem; border-radius: 50%; margin-right: .4rem; background: var(--fahrzeugfarbe, var(--akzent)); }
+dl { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0; }
+dd { margin: 0; font-variant-numeric: tabular-nums; }
+.ps { color: var(--akzent); font: 750 1rem var(--mono); }
+.fahrzeug .details { flex-basis: 100%; }
+.leer {
+    margin: 0; padding: clamp(2rem, 6vw, 4rem) 1rem; text-align: center;
+    color: var(--gedaempft); border: 1px dashed #676874;
+    background: repeating-linear-gradient(-45deg, transparent 0 16px, #71738120 16px 17px);
+}
+#status, #treffer { margin: .65rem 0; color: var(--akzent); font-size: .9rem; }
+#status:empty, #treffer:empty { margin: 0; }
+#status.fehler { color: #ffb6a9; }
+#server-hinweis { margin: 1rem 0 0; padding: .65rem .8rem; border-left: 3px solid var(--akzent); background: var(--tief); }
+@media (max-width: 990px) {
+    .leitstand { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+    .streckenkarte { grid-column: 1 / -1; }
+    .streckenansicht { max-width: 43rem; margin-inline: auto; }
+
+    .fahrzeug { grid-template-columns: minmax(5rem, 1fr) minmax(6rem, 1fr); }
+    .aktionen { grid-column: 1 / -1; }
+}
+@media (max-width: 720px) { .werkstatt { grid-template-columns: 1fr; } }
+@media (max-width: 490px) {
+    .titelblock { align-items: start; flex-direction: column; }
+    .sparte { font-size: .77rem; }
+    .schnellzugriff { gap: .25rem; }
+    .streckenansicht { aspect-ratio: 1.95; }
+    .streckenpunkt { font-size: .76rem; width: clamp(4.35rem, 29%, 6.4rem); gap: .15rem; }
+    .strecken-kopf { padding: .65rem .65rem 0; }
+    .streckenstatus { padding-inline: .65rem; }
+    .schnellzugriff a { padding: .28rem .4rem; font-size: .8rem; }
+    .instrument { padding: .3rem; }
+    .skala, .bogen { inset: .34rem; }
+    .messwert span, .skala-start, .skala-ende { font-size: .7rem; }
+    .skala-start, .skala-ende { top: 81%; }
+    #nadel { height: 2px; }
+    .boxenplan { gap: .17rem; margin-top: .65rem; }
+    .leistungsbalken { gap: .12rem; }
+    .leistungsbalken button { font-size: .75rem; letter-spacing: -.055em; }
+}
+@media (prefers-reduced-motion: reduce) { #nadel { transition: none; } }
+
+#fahrzeug-aktion { width: min(91vw, 29rem); }
+#fahrzeug-aktion .dialogkopf { display: flex; justify-content: space-between; align-items: start; gap: .75rem; }
+#fahrzeug-aktion .dialogkopf h2 { margin: 0; }
+#aktion-info { margin: .55rem 0 .75rem; }
+#aktion-felder label { display: block; margin-bottom: .65rem; }
+#aktion-felder input { display: block; margin-top: .2rem; }
+#aktion-status { margin: .55rem 0 0; color: var(--fehlerfarbe, #9f2b38); }
+#aktion-status:empty { margin: 0; }
+#fahrzeug-aktion {
+    --fehlerfarbe: #ffb6a9;
+    color: #f5f2e7; background: var(--flaeche);
+    border: 1px solid var(--linie); border-top: 4px solid var(--akzent);
+    padding: 1rem;
+}
+#fahrzeug-aktion::backdrop { background: #101115bb; }

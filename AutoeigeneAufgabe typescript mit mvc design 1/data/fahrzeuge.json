@@ -1,0 +1,8010 @@
+[
+  {
+    "id": "aufgabe-auto-1",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 338,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-2",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 242,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-3",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 148,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-4",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 114,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-5",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 25,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-6",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 294,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-7",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 219,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-8",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 124,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-9",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 43,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-10",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 211,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-11",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 300,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-12",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 262,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-13",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 232,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-14",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 292,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-15",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 26,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-16",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 45,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-17",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 108,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-18",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 247,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-19",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 306,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-20",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 229,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-21",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 225,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-22",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 255,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-23",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 208,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-24",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 165,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-25",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 34,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-26",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 160,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-27",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 31,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-28",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 326,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-29",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 54,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-30",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 279,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-31",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 159,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-32",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 203,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-33",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 240,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-34",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 98,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-35",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 16,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-36",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 86,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-37",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 13,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-38",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 141,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-39",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 139,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-40",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 57,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-41",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 69,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-42",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 332,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-43",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 172,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-44",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 230,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-45",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 210,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-46",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 116,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-47",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 346,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-48",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 63,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-49",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 296,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-50",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 334,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-51",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 344,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-52",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 206,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-53",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 69,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-54",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 259,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-55",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 210,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-56",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 169,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-57",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 108,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-58",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 207,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-59",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 90,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-60",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 134,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-61",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 240,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-62",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 15,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-63",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 2,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-64",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 341,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-65",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 141,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-66",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 117,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-67",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 17,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-68",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 257,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-69",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 307,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-70",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 286,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-71",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 257,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-72",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 159,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-73",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 91,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-74",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 63,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-75",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 172,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-76",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 131,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-77",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 239,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-78",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 228,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-79",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 62,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-80",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 28,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-81",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 22,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-82",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 217,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-83",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 141,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-84",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 337,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-85",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 119,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-86",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 215,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-87",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 63,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-88",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 303,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-89",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 212,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-90",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 47,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-91",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 346,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-92",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 80,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-93",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 347,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-94",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 22,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-95",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 2,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-96",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 236,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-97",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 295,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-98",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 293,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-99",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 265,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-100",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 125,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-101",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 190,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-102",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 14,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-103",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 96,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-104",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 217,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-105",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 10,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-106",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 227,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-107",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 227,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-108",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 46,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-109",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 70,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-110",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 133,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-111",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 283,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-112",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 58,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-113",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 102,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-114",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 161,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-115",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 128,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-116",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 183,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-117",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 132,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-118",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 5,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-119",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 192,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-120",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 73,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-121",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 205,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-122",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 70,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-123",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 147,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-124",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 10,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-125",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 51,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-126",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 138,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-127",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 6,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-128",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 184,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-129",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 176,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-130",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 319,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-131",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 202,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-132",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 297,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-133",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 21,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-134",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 43,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-135",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 241,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-136",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 91,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-137",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 3,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-138",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 94,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-139",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 104,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-140",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 300,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-141",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 231,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-142",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 229,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-143",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 165,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-144",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 118,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-145",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 63,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-146",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 306,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-147",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 111,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-148",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 19,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-149",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 136,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-150",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 66,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-151",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 39,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-152",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 193,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-153",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 127,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-154",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 135,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-155",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 347,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-156",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 119,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-157",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 210,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-158",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 117,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-159",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 50,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-160",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 66,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-161",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 208,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-162",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 206,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-163",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 171,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-164",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 14,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-165",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 177,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-166",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 152,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-167",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 187,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-168",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 224,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-169",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 342,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-170",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 212,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-171",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 313,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-172",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 91,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-173",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 237,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-174",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 256,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-175",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 256,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-176",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 348,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-177",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 227,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-178",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 342,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-179",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 234,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-180",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 298,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-181",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 295,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-182",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 30,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-183",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 112,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-184",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 28,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-185",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 137,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-186",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 49,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-187",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 299,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-188",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 138,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-189",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 98,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-190",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 18,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-191",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 334,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-192",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 86,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-193",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 256,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-194",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 306,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-195",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 142,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-196",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 239,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-197",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 279,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-198",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 280,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-199",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 120,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-200",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 48,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-201",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 21,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-202",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 107,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-203",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 225,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-204",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 175,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-205",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 248,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-206",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 101,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-207",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 170,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-208",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 331,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-209",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 173,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-210",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 86,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-211",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 56,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-212",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 164,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-213",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 121,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-214",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 277,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-215",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 252,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-216",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 33,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-217",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 340,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-218",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 324,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-219",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 245,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-220",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 345,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-221",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 161,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-222",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 199,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-223",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 49,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-224",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 239,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-225",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 251,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-226",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 218,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-227",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 182,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-228",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 62,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-229",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 99,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-230",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 76,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-231",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 5,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-232",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 336,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-233",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 345,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-234",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 156,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-235",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 169,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-236",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 185,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-237",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 163,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-238",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 3,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-239",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 335,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-240",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 60,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-241",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 234,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-242",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 296,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-243",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 7,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-244",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 184,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-245",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 198,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-246",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 143,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-247",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 290,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-248",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 93,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-249",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 171,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-250",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 152,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-251",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 13,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-252",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 229,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-253",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 145,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-254",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 325,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-255",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 193,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-256",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 175,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-257",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 104,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-258",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 305,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-259",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 231,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-260",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 227,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-261",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 176,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-262",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 83,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-263",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 91,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-264",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 143,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-265",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 213,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-266",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 229,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-267",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 213,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-268",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 234,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-269",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 39,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-270",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 80,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-271",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 289,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-272",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 31,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-273",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 52,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-274",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 331,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-275",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 180,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-276",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 233,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-277",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 258,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-278",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 251,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-279",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 170,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-280",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 118,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-281",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 245,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-282",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 111,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-283",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 281,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-284",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 122,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-285",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 5,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-286",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 92,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-287",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 284,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-288",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 158,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-289",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 36,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-290",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 156,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-291",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 340,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-292",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 125,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-293",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 283,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-294",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 281,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-295",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 121,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-296",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 276,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-297",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 155,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-298",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 61,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-299",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 64,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-300",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 3,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-301",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 336,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-302",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 93,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-303",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 244,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-304",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 19,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-305",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 315,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-306",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 196,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-307",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 30,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-308",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 5,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-309",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 78,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-310",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 298,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-311",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 207,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-312",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 30,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-313",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 239,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-314",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 186,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-315",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 271,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-316",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 121,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-317",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 329,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-318",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 23,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-319",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 258,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-320",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 227,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-321",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 290,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-322",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 229,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-323",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 63,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-324",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 122,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-325",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 21,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-326",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 265,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-327",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 96,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-328",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 320,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-329",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 67,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-330",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 17,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-331",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 136,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-332",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 264,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-333",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 250,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-334",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 223,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-335",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 152,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-336",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 207,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-337",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 81,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-338",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 336,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-339",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 279,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-340",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 132,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-341",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 346,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-342",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 273,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-343",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 27,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-344",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 279,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-345",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 143,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-346",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 222,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-347",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 284,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-348",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 349,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-349",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 264,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-350",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 82,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-351",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 277,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-352",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 116,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-353",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 236,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-354",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 285,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-355",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 164,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-356",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 341,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-357",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 4,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-358",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 103,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-359",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 44,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-360",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 39,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-361",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 297,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-362",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 222,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-363",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 91,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-364",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 282,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-365",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 327,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-366",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 7,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-367",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 38,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-368",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 180,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-369",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 157,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-370",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 337,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-371",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 206,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-372",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 230,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-373",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 183,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-374",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 166,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-375",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 324,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-376",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 15,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-377",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 124,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-378",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 218,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-379",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 145,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-380",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 294,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-381",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 50,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-382",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 108,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-383",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 349,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-384",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 339,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-385",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 234,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-386",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 284,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-387",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 149,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-388",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 242,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-389",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 8,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-390",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 254,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-391",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 16,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-392",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 14,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-393",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 65,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-394",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 46,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-395",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 66,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-396",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 106,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-397",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 188,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-398",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 166,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-399",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 24,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-400",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 155,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-401",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 70,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-402",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 203,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-403",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 309,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-404",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 327,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-405",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 7,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-406",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 288,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-407",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 222,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-408",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 239,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-409",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 7,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-410",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 197,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-411",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 299,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-412",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 82,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-413",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 190,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-414",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 294,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-415",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 341,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-416",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 324,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-417",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 106,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-418",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 140,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-419",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 190,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-420",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 19,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-421",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 294,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-422",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 136,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-423",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 67,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-424",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 99,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-425",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 331,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-426",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 98,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-427",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 150,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-428",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 274,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-429",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 110,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-430",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 162,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-431",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 38,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-432",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 190,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-433",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 217,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-434",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 98,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-435",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 219,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-436",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 59,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-437",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 30,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-438",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 159,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-439",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 157,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-440",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 79,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-441",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 218,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-442",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 263,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-443",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 171,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-444",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 162,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-445",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 184,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-446",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 111,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-447",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 121,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-448",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 2,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-449",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 221,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-450",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 339,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-451",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 81,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-452",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 88,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-453",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 34,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-454",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 233,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-455",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 69,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-456",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 251,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-457",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 293,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-458",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 103,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-459",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 97,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-460",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 35,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-461",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 77,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-462",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 347,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-463",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 23,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-464",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 130,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-465",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 143,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-466",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 254,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-467",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 334,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-468",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 223,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-469",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 290,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-470",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 127,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-471",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 281,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-472",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 337,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-473",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 132,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-474",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 79,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-475",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 80,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-476",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 98,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-477",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 2,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-478",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 49,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-479",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 292,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-480",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 68,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-481",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 208,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-482",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 71,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-483",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 214,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-484",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 303,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-485",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 106,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-486",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 119,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-487",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 339,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-488",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 233,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-489",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 298,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-490",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 283,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-491",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 169,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-492",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 221,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-493",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 64,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-494",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 155,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-495",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 310,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-496",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 308,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-497",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 187,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-498",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 337,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-499",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 24,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-500",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 6,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-501",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 193,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-502",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 100,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-503",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 172,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-504",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 264,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-505",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 140,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-506",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 127,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-507",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 249,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-508",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 272,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-509",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 19,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-510",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 37,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-511",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 298,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-512",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 297,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-513",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 335,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-514",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 348,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-515",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 2,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-516",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 182,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-517",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 111,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-518",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 320,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-519",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 275,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-520",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 69,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-521",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 349,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-522",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 213,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-523",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 93,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-524",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 64,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-525",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 348,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-526",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 321,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-527",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 100,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-528",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 104,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-529",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 49,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-530",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 63,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-531",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 274,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-532",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 134,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-533",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 157,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-534",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 144,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-535",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 173,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-536",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 175,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-537",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 242,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-538",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 80,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-539",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 237,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-540",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 205,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-541",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 254,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-542",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 74,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-543",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 176,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-544",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 81,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-545",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 128,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-546",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 279,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-547",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 137,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-548",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 25,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-549",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 182,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-550",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 68,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-551",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 280,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-552",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 166,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-553",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 341,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-554",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 36,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-555",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 288,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-556",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 73,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-557",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 90,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-558",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 150,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-559",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 99,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-560",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 271,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-561",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 227,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-562",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 93,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-563",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 226,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-564",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 277,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-565",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 169,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-566",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 128,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-567",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 252,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-568",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 52,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-569",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 131,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-570",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 119,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-571",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 78,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-572",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 218,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-573",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 282,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-574",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 264,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-575",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 280,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-576",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 4,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-577",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 141,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-578",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 297,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-579",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 330,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-580",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 280,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-581",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 22,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-582",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 29,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-583",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 309,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-584",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 76,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-585",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 98,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-586",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 264,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-587",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 229,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-588",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 286,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-589",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 190,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-590",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 107,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-591",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 76,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-592",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 283,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-593",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 157,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-594",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 276,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-595",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 145,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-596",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 31,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-597",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 60,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-598",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 143,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-599",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 323,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-600",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 155,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-601",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 226,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-602",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 337,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-603",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 345,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-604",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 341,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-605",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 107,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-606",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 224,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-607",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 203,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-608",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 170,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-609",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 216,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-610",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 275,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-611",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 140,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-612",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 111,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-613",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 326,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-614",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 249,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-615",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 243,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-616",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 248,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-617",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 193,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-618",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 165,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-619",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 341,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-620",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 214,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-621",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 14,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-622",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 51,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-623",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 276,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-624",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 211,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-625",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 117,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-626",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 15,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-627",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 68,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-628",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 10,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-629",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 155,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-630",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 91,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-631",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 290,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-632",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 312,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-633",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 78,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-634",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 12,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-635",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 170,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-636",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 231,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-637",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 150,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-638",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 321,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-639",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 340,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-640",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 8,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-641",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 239,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-642",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 33,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-643",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 342,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-644",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 90,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-645",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 310,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-646",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 34,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-647",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 224,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-648",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 204,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-649",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 102,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-650",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 298,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-651",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 126,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-652",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 83,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-653",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 78,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-654",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 13,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-655",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 98,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-656",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 132,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-657",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 250,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-658",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 240,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-659",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 157,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-660",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 347,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-661",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 126,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-662",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 247,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-663",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 45,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-664",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 33,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-665",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 197,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-666",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 146,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-667",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 163,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-668",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 203,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-669",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 257,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-670",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 246,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-671",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 93,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-672",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 205,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-673",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 260,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-674",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 68,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-675",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 301,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-676",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 286,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-677",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 18,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-678",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 270,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-679",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 268,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-680",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 2,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-681",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 324,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-682",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 85,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-683",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 293,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-684",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 227,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-685",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 131,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-686",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 216,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-687",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 320,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-688",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 184,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-689",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 227,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-690",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 126,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-691",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 277,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-692",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 249,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-693",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 95,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-694",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 256,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-695",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 80,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-696",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 67,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-697",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 331,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-698",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 99,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-699",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 83,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-700",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 153,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-701",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 8,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-702",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 124,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-703",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 210,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-704",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 30,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-705",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 156,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-706",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 339,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-707",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 316,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-708",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 198,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-709",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 119,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-710",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 60,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-711",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 336,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-712",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 207,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-713",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 165,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-714",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 23,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-715",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 54,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-716",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 252,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-717",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 275,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-718",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 264,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-719",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 162,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-720",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 19,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-721",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 202,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-722",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 73,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-723",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 57,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-724",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 188,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-725",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 195,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-726",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 215,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-727",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 279,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-728",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 309,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-729",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 319,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-730",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 21,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-731",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 113,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-732",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 273,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-733",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 8,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-734",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 4,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-735",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 171,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-736",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 220,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-737",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 177,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-738",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 144,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-739",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 287,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-740",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 65,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-741",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 209,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-742",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 52,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-743",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 230,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-744",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 20,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-745",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 234,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-746",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 114,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-747",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 319,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-748",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 148,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-749",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 258,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-750",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 331,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-751",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 33,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-752",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 238,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-753",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 240,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-754",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 193,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-755",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 275,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-756",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 300,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-757",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 107,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-758",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 110,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-759",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 274,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-760",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 51,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-761",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 350,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-762",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 147,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-763",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 241,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-764",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 80,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-765",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 317,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-766",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 16,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-767",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 205,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-768",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 124,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-769",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 69,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-770",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 128,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-771",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 206,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-772",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 176,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-773",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 203,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-774",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 160,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-775",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 49,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-776",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 284,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-777",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 257,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-778",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 265,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-779",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 288,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-780",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 293,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-781",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 145,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-782",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 107,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-783",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 145,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-784",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 204,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-785",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 142,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-786",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 194,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-787",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 122,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-788",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 139,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-789",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 285,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-790",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 182,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-791",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 78,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-792",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 222,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-793",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 339,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-794",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 34,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-795",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 138,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-796",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 34,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-797",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 100,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-798",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 49,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-799",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 346,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-800",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 38,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-801",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 303,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-802",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 259,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-803",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 139,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-804",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 97,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-805",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 64,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-806",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 191,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-807",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 107,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-808",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 25,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-809",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 37,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-810",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 177,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-811",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 341,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-812",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 61,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-813",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 174,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-814",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 85,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-815",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 342,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-816",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 82,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-817",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 45,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-818",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 19,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-819",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 83,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-820",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 150,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-821",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 301,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-822",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 168,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-823",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 23,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-824",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 328,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-825",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 86,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-826",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 191,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-827",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 59,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-828",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 28,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-829",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 236,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-830",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 339,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-831",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 178,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-832",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 306,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-833",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 340,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-834",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 161,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-835",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 193,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-836",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 239,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-837",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 90,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-838",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 268,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-839",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 143,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-840",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 111,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-841",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 17,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-842",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 289,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-843",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 290,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-844",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 337,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-845",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 21,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-846",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 203,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-847",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 306,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-848",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 246,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-849",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 247,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-850",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 155,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-851",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 321,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-852",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 285,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-853",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 25,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-854",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 86,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-855",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 143,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-856",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 7,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-857",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 350,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-858",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 288,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-859",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 94,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-860",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 274,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-861",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 121,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-862",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 103,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-863",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 46,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-864",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 277,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-865",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 312,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-866",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 291,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-867",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 190,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-868",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 239,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-869",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 258,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-870",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 265,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-871",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 167,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-872",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 326,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-873",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 193,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-874",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 64,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-875",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 334,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-876",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 308,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-877",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 4,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-878",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 82,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-879",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 121,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-880",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 349,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-881",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 80,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-882",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 149,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-883",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 198,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-884",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 299,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-885",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 79,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-886",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 13,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-887",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 55,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-888",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 281,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-889",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 251,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-890",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 160,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-891",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 301,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-892",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 214,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-893",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 124,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-894",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 86,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-895",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 91,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-896",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 303,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-897",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 337,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-898",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 53,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-899",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 322,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-900",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 68,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-901",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 328,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-902",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 59,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-903",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 258,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-904",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 277,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-905",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 68,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-906",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 75,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-907",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 111,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-908",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 120,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-909",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 329,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-910",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 279,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-911",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 113,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-912",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 156,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-913",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 202,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-914",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 192,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-915",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 10,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-916",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 286,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-917",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 168,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-918",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 112,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-919",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 188,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-920",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 128,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-921",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 255,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-922",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 103,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-923",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 33,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-924",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 210,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-925",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 178,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-926",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 195,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-927",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 96,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-928",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 205,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-929",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 33,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-930",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 141,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-931",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 339,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-932",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 267,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-933",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 242,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-934",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 117,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-935",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 264,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-936",
+    "marke": "Opel",
+    "farbe": "grün",
+    "ps": 43,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-937",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 114,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-938",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 117,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-939",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 175,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-940",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 113,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-941",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 165,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-942",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 10,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-943",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 273,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-944",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 118,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-945",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 106,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-946",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 101,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-947",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 3,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-948",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 303,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-949",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 157,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-950",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 113,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-951",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 30,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-952",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 118,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-953",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 138,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-954",
+    "marke": "Mercedes",
+    "farbe": "gelb",
+    "ps": 22,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-955",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 220,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-956",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 338,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-957",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 258,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-958",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 173,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-959",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 96,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-960",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 259,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-961",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 225,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-962",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 298,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-963",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 291,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-964",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 149,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-965",
+    "marke": "Opel",
+    "farbe": "gelb",
+    "ps": 256,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-966",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 99,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-967",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 27,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-968",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 236,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-969",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 136,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-970",
+    "marke": "Opel",
+    "farbe": "blau",
+    "ps": 236,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-971",
+    "marke": "Audi",
+    "farbe": "rot",
+    "ps": 83,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-972",
+    "marke": "VW",
+    "farbe": "rot",
+    "ps": 37,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-973",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 319,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-974",
+    "marke": "BMW",
+    "farbe": "grün",
+    "ps": 335,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-975",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 66,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-976",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 86,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-977",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 199,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-978",
+    "marke": "VW",
+    "farbe": "gelb",
+    "ps": 68,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-979",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 54,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-980",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 35,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-981",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 173,
+    "reifenmarke": "Continental",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-982",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 170,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-983",
+    "marke": "Mercedes",
+    "farbe": "blau",
+    "ps": 116,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-984",
+    "marke": "Audi",
+    "farbe": "blau",
+    "ps": 55,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-985",
+    "marke": "BMW",
+    "farbe": "blau",
+    "ps": 327,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-986",
+    "marke": "Audi",
+    "farbe": "gelb",
+    "ps": 75,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-987",
+    "marke": "Opel",
+    "farbe": "rot",
+    "ps": 281,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-988",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 3,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 18
+  },
+  {
+    "id": "aufgabe-auto-989",
+    "marke": "Audi",
+    "farbe": "grün",
+    "ps": 217,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-990",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 287,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-991",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 254,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-992",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 22,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-993",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 29,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-994",
+    "marke": "BMW",
+    "farbe": "rot",
+    "ps": 41,
+    "reifenmarke": "Continental",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-995",
+    "marke": "BMW",
+    "farbe": "gelb",
+    "ps": 50,
+    "reifenmarke": "Pirelli",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-996",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 287,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-997",
+    "marke": "VW",
+    "farbe": "grün",
+    "ps": 109,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-998",
+    "marke": "Mercedes",
+    "farbe": "rot",
+    "ps": 152,
+    "reifenmarke": "Continental",
+    "reifengroesse": 17
+  },
+  {
+    "id": "aufgabe-auto-999",
+    "marke": "VW",
+    "farbe": "blau",
+    "ps": 273,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "aufgabe-auto-1000",
+    "marke": "Mercedes",
+    "farbe": "grün",
+    "ps": 329,
+    "reifenmarke": "Bridgestone",
+    "reifengroesse": 16
+  },
+  {
+    "id": "bbb97459-7437-46fd-9e02-143ce83c5578",
+    "marke": "BMW",
+    "farbe": "Schwarz",
+    "ps": 500,
+    "reifenmarke": "Michelin",
+    "reifengroesse": 20
+  }
+]

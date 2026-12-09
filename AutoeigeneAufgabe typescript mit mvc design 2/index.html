@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#efedf5">
+  <title>Fahrzeugatlas</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/src/view/app.ts"></script>
+</head>
+<body>
+  <main class="studio">
+    <aside class="werkbank" aria-labelledby="werkbank-titel">
+      <a class="wortmarke" href="/" aria-label="Fahrzeugatlas Startseite"><span class="signet" aria-hidden="true"></span> ATLAS</a>
+      <button class="primaer" id="neu" type="button" disabled><span aria-hidden="true">+</span> Fahrzeug aufnehmen</button>
+
+      <h2 id="werkbank-titel">Fahrzeuge finden</h2>
+      <div class="suche">
+        <label for="suche">Im Bestand suchen</label>
+        <input id="suche" type="search" placeholder="Audi, 150 PS, Michelin …">
+      </div>
+      <details class="filter">
+        <summary>Weitere Filter</summary>
+        <form id="zusatzfilter">
+          <label>Baujahr <input name="baujahr" type="number" step="1"></label>
+          <label>Kilometerstand (km) <input name="kilometerstand" type="number" min="0" step="1"></label>
+          <label>Hubraum (cm³) <input name="hubraum" type="number" min="0" step="1"></label>
+          <label>Verbrauch (l/100 km) <input name="verbrauch" type="number" min="0" step="any"></label>
+          <label>Profiltiefe (mm) <input name="profilstand" type="number" min="0" step="any"></label>
+        </form>
+      </details>
+      <button class="texttaste" id="reset-filter" type="button" hidden>Filter löschen</button>
+
+      <div class="belegung">
+        <div class="belegung-titel">Garagenbelegung</div>
+        <p id="kapazitaet" role="status">Bestand wird geladen …</p>
+        <div class="belegung-balken" aria-hidden="true"><span id="belegung-fuellung"></span></div>
+      </div>
+      <p id="status" role="status"></p>
+      <p id="server-hinweis">Vorschau geöffnet? Hier geht’s zum <a href="http://127.0.0.1:4273/">Fahrzeugatlas auf Port 4273</a>.</p>
+      <button type="button" id="neu-laden" hidden>Bestand neu laden</button>
+    </aside>
+
+    <section class="labor" aria-labelledby="seitentitel">
+      <header class="labor-kopf">
+        <div>
+          <p class="rubrik">Fahrzeugatlas</p>
+          <h1 id="seitentitel">Lack<span>labor</span></h1>
+        </div>
+        <div class="ansichten" aria-label="Ansicht wechseln">
+          <button type="button" id="ansicht-galerie" aria-controls="lackproben" aria-pressed="true">Lackwand</button>
+          <button type="button" id="ansicht-diagramm" aria-controls="atlasblatt" aria-pressed="false">Leistungsbild</button>
+        </div>
+      </header>
+
+      <div id="lackproben" class="lackproben" aria-label="Nach Lackgruppe filtern"></div>
+      <section id="atlasblatt" class="atlasblatt" aria-labelledby="atlas-titel" hidden>
+        <div class="blattkopf">
+          <h2 id="atlas-titel">Leistungsbild</h2>
+          <p>Wähle einen Punkt für die Fahrzeugakte.</p>
+        </div>
+        <div class="diagramm">
+          <div class="achse" aria-hidden="true">
+            <span class="achsentitel">PS</span>
+            <span style="--y:5%">&gt;500</span>
+            <span style="--y:15%">500</span>
+            <span style="--y:31.2%">400</span>
+            <span style="--y:47.4%">300</span>
+            <span style="--y:63.6%">200</span>
+            <span style="--y:79.8%">100</span>
+            <span style="--y:96%">0</span>
+          </div>
+          <canvas id="lackdiagramm" aria-hidden="true"></canvas>
+          <div class="achsennamen" aria-hidden="true"><span>Rot</span><span>Gelb</span><span>Grün</span><span>Blau</span><span>Neutral</span><span>Weitere</span></div>
+        </div>
+        <p id="kartenhinweis" class="kartenhinweis"></p>
+      </section>
+
+      <section id="register-seite" class="filmstreifen" aria-labelledby="film-titel">
+        <div class="filmstreifen-kopf">
+          <div>
+            <h2 id="film-titel">Filmstreifen</h2>
+            <p id="treffer" role="status">Bestand wird geladen …</p>
+          </div>
+          <nav class="seitenwahl" aria-label="Filmstreifen durchblättern" id="seitenwahl" hidden>
+            <button type="button" id="seite-zurueck">Zurück</button>
+            <span id="seitenstand"></span>
+            <button type="button" id="seite-weiter">Weiter</button>
+          </nav>
+        </div>
+        <ul id="register-liste" class="registerliste" aria-label="Fahrzeuge"></ul>
+      </section>
+    </section>
+
+    <section id="fahrzeugakte" class="akte" aria-labelledby="akte-titel">
+      <header class="aktenkopf">
+        <h2 id="akte-titel">Fahrzeugakte</h2>
+        <a href="#film-titel" class="texttaste aktenlink">Zur Auswahl</a>
+      </header>
+      <p id="akte-leer">Wähle ein Fahrzeug im Filmstreifen oder im Leistungsbild.</p>
+      <div id="akte-inhalt" hidden>
+        <div id="lackkarte" class="lackkarte">
+          <span id="akte-farbe"></span>
+          <div class="lackmodell" aria-hidden="true"><span class="karosserie"></span><span class="rad"></span><span class="rad"></span></div>
+          <strong id="akte-ps"></strong>
+        </div>
+        <h3 id="akte-marke" tabindex="-1"></h3>
+        <dl id="akte-daten" class="aktenwerte"></dl>
+        <p id="akte-status" role="status"></p>
+        <div class="aktenaktionen">
+          <button type="button" id="fahren">Fahren</button>
+          <button type="button" id="tanken">Tanken</button>
+          <button type="button" id="bearbeiten" class="primaer">Bearbeiten</button>
+          <button type="button" id="loeschen" class="gefahr">Löschen</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="erfassung" aria-labelledby="form-titel">
+    <form id="fahrzeug-form">
+      <header class="dialogkopf">
+        <h2 id="form-titel">Fahrzeug aufnehmen</h2>
+        <button type="button" id="abbrechen">Schließen</button>
+      </header>
+      <fieldset id="formular-felder">
+        <div class="formularraster">
+          <label>Marke <input name="marke" required maxlength="60" autofocus></label>
+          <label>Farbe <input name="farbe" required maxlength="40"></label>
+          <label>Leistung (PS) <input name="ps" type="number" min="1" step="1" required></label>
+          <label>Reifenmarke <input name="reifenmarke" value="Michelin" required maxlength="60"></label>
+          <label>Reifengröße (Zoll) <input name="reifengroesse" value="15" type="number" min="1" step="1" required></label>
+        </div>
+        <details class="form-details">
+          <summary>Weitere Fahrzeugdaten (optional)</summary>
+          <div class="formularraster">
+            <label>Baujahr <input name="baujahr" type="number" min="1886" max="9999" step="1"></label>
+            <label>Kilometerstand (km) <input name="kilometerstand" type="number" min="0" step="1"></label>
+            <label>Hubraum (cm³) <input name="hubraum" type="number" min="0" step="1"></label>
+            <label>Verbrauch (l/100 km) <input name="verbrauch" type="number" min="0" step="any"></label>
+            <label>Profiltiefe (mm) <input name="profilstand" type="number" min="0" step="any"></label>
+          </div>
+        </details>
+        <button type="submit" class="primaer" id="speichern">Fahrzeug speichern</button>
+      </fieldset>
+      <p role="status" id="formular-status"></p>
+    </form>
+  </dialog>
+  <dialog id="fahrzeug-aktion" aria-labelledby="aktion-titel">
+    <form id="fahrzeug-aktion-form">
+      <header class="dialogkopf">
+        <h2 id="aktion-titel"></h2>
+        <button type="button" id="aktion-schliessen">Schließen</button>
+      </header>
+      <p id="aktion-info"></p>
+      <fieldset id="aktion-felder">
+        <label id="aktion-startfeld" hidden>Aktueller Kilometerstand (km)
+          <input type="number" id="aktion-startstand" min="0" step="1" disabled>
+        </label>
+        <label><span id="aktion-mengeneinheit"></span>
+          <input type="number" id="aktion-menge" required>
+        </label>
+        <button type="submit" class="primaer" id="aktion-absenden"></button>
+      </fieldset>
+      <p role="status" id="aktion-status"></p>
+    </form>
+  </dialog>
+</body>
+</html>

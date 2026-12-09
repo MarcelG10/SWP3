@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Taschenrechner</title>
+  <link rel="stylesheet" href="Taschenrechner.css">
+  <script src="Taschenrechner.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Taschenrechner</h1>
+    <output id="display" aria-label="Anzeige">0</output>
+
+    <div class="keys">
+      <div class="ziffern">
+        <button onclick="eingeben('7')">7</button>
+        <button onclick="eingeben('8')">8</button>
+        <button onclick="eingeben('9')">9</button>
+        <button onclick="eingeben('4')">4</button>
+        <button onclick="eingeben('5')">5</button>
+        <button onclick="eingeben('6')">6</button>
+        <button onclick="eingeben('1')">1</button>
+        <button onclick="eingeben('2')">2</button>
+        <button onclick="eingeben('3')">3</button>
+        <button onclick="eingeben('0')">0</button>
+      </div>
+
+      <div class="rechenoperationen">
+        <button onclick="zeichenWaehlen('+')" aria-label="Plus">+</button>
+        <button onclick="zeichenWaehlen('-')" aria-label="Minus">−</button>
+        <button onclick="zeichenWaehlen('*')" aria-label="Mal">×</button>
+        <button onclick="zeichenWaehlen('/')" aria-label="Geteilt">÷</button>
+        <button onclick="berechnen()" aria-label="Ergebnis">=</button>
+        <button onclick="loeschen()" aria-label="Alles löschen">C</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
