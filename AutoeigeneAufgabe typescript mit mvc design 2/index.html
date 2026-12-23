@@ -6,7 +6,24 @@
   <meta name="theme-color" content="#efedf5">
   <title>Fahrzeugatlas</title>
   <link rel="stylesheet" href="/style.css">
-  <script type="module" src="/src/view/app.ts"></script>
+  <script type="module">
+    const server = "http://127.0.0.1:4273";
+    if (location.origin === server) {
+      await import("/src/view/app.ts");
+    } else if (location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) {
+      try {
+        await fetch(server + "/", { mode: "no-cors", signal: AbortSignal.timeout(2500) });
+        location.replace(server + "/" + location.search + location.hash);
+      } catch {
+        const hinweis = document.createElement("p");
+        hinweis.setAttribute("role", "alert");
+        hinweis.textContent = "Der Fahrzeugserver ist nicht erreichbar. Öffne Start.cmd im Projektordner und lass das Fenster offen.";
+        document.body.prepend(hinweis);
+      }
+    } else {
+      await import("/src/view/app.ts");
+    }
+  </script>
 </head>
 <body>
   <main class="studio">

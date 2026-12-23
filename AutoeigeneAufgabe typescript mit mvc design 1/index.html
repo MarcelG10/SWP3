@@ -6,20 +6,22 @@
   <meta name="theme-color" content="#101115">
   <title>Boxengasse | Fuhrpark</title>
   <link rel="stylesheet" href="style.css">
-  <script>
-    const istLiveServer = ["127.0.0.1", "localhost"].includes(location.hostname) && location.port === "5501";
-    if (istLiveServer) {
-      const boxengasse = "http://127.0.0.1:4173/";
-      fetch(boxengasse, { method: "HEAD", mode: "no-cors", signal: AbortSignal.timeout(2000) })
-        .then(() => location.replace(boxengasse))
-        .catch(() => {
-          document.getElementById("leer").textContent = "Der Boxengasse-Server ist noch aus. Starte ihn in VS Code mit F5.";
-        });
+  <script type="module">
+    const server = "http://127.0.0.1:4173";
+    if (location.origin === server) {
+      await import("/src/view/app.ts");
+    } else if (location.protocol === "file:" || ["localhost", "127.0.0.1", "[::1]"].includes(location.hostname)) {
+      try {
+        await fetch(server + "/", { mode: "no-cors", signal: AbortSignal.timeout(2500) });
+        location.replace(server + "/" + location.search + location.hash);
+      } catch {
+        const hinweis = document.createElement("p");
+        hinweis.setAttribute("role", "alert");
+        hinweis.textContent = "Der Fahrzeugserver ist nicht erreichbar. Öffne Start.cmd im Projektordner und lass das Fenster offen.";
+        document.body.prepend(hinweis);
+      }
     } else {
-      const app = document.createElement("script");
-      app.type = "module";
-      app.src = "/src/view/app.ts";
-      document.head.append(app);
+      await import("/src/view/app.ts");
     }
   </script>
 </head>
